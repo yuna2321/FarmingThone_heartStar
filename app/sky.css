@@ -1,0 +1,90 @@
+﻿.sky {
+  position: fixed;
+  inset: -22px;
+  z-index: -1;
+  overflow: hidden;
+  transition: translate 0.8s ease-out;
+  background:
+    radial-gradient(ellipse at center, #101338 4%, transparent 65%),
+    linear-gradient(
+      150deg,
+      #090d2b 5%,
+      #21215b 35%,
+      #694999 48%,
+      #302763 59%,
+      #101238 80%,
+      #473283
+    );
+}
+.sky > * {
+  position: absolute;
+}
+.sky svg {
+  opacity: 0.65;
+  mask-image: linear-gradient(
+    150deg,
+    transparent 24%,
+    black 50%,
+    transparent 72%
+  );
+  animation: mist 24s ease-in-out infinite alternate;
+}
+.sky canvas {
+  animation: drift 12s ease-in-out infinite alternate;
+}
+.sky b,
+.mascot span {
+  color: #fff7d6;
+  text-shadow: 0 0 10px #ffe496;
+  animation: blink 3s infinite alternate;
+}
+.sky b:nth-child(3n) {
+  color: #adfaff;
+  text-shadow: 0 0 13px #63bcff;
+}
+.sky i {
+  top: 9%;
+  right: 5%;
+  width: 160px;
+  height: 2px;
+  border-radius: 100%;
+  background: linear-gradient(90deg, white, transparent);
+  animation: shoot 9s infinite;
+}
+.cloud {
+  width: 40vw;
+  height: 25vh;
+  bottom: -7vh;
+  left: -12vw;
+  filter: blur(5px);
+  animation: drift 9s infinite alternate;
+}
+.cloud u {
+  position: absolute;
+  width: 39%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 68% 24%,
+    #e5bdfc,
+    #9c73dd 34%,
+    #5645a0 66%
+  );
+  box-shadow:
+    inset -7px 10px 20px #ffd3f8,
+    0 -12px 50px #e8a4ff80;
+}
+.c1 {
+  left: auto;
+  right: -11vw;
+  scale: -1 1;
+  animation-duration: 14s;
+  filter: blur(6px) hue-rotate(18deg);
+}
+@media (max-width: 700px) {
+  .cloud {
+    width: 70vw;
+    height: 14vh;
+    bottom: -3vh;
+  }
+}

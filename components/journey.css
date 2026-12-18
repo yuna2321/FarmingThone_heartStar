@@ -1,0 +1,208 @@
+﻿.journey {
+  width: min(960px, 95vw);
+  padding: 26px 0 44px;
+  display: grid;
+  justify-items: center;
+  gap: 24px;
+}
+.journey .trail {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 10px;
+}
+.trail span {
+  margin-left: auto;
+}
+.journey button,
+.journey select,
+.journey summary {
+  font: inherit;
+  margin: 0;
+  border-radius: 28px;
+  padding: 12px 21px;
+  cursor: pointer;
+}
+.journey button:not(.gold),
+.journey summary {
+  background: #39326d;
+  color: #fffdf4;
+  box-shadow: 0 4px #191043;
+  border: 2px solid #b4a8eb;
+}
+.journey button:hover {
+  translate: 0 -3px;
+  filter: brightness(1.15);
+}
+.journey h1 {
+  font-size: clamp(29px, 5vw, 48px);
+  outline: none;
+  text-shadow: 0 4px #59397f;
+}
+.journey article,
+.station {
+  border-radius: 38px;
+  background: #fffdf4;
+  border: 6px solid #c7b5ff;
+  color: #38254f;
+  padding: 28px clamp(14px, 4vw, 48px);
+  width: min(700px, 94vw);
+  box-shadow:
+    0 8px #8971ca,
+    0 0 48px #8866d673;
+  line-height: 1.45;
+  animation: pop 0.38s ease-out;
+}
+.journey article > button {
+  margin: 8px;
+}
+.journey article img {
+  display: block;
+  width: 126px;
+  margin: -10px auto 14px;
+  animation: bob 4s infinite;
+}
+.journey h3,
+.journey p {
+  margin: 12px auto;
+}
+.journey ol {
+  text-align: left;
+}
+.journey .options,
+.orbit {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+.journey .options button {
+  background: #f1ebff;
+  color: #3a2759;
+  box-shadow: 0 4px #c7b5ff;
+  flex: 1 1 43%;
+  min-width: 120px;
+}
+.journey .orbit {
+  gap: 16px;
+  padding: 32px 0;
+}
+.journey .orbit button {
+  background: none;
+  border: none;
+  box-shadow: none;
+  font-size: 27px;
+  text-shadow: 0 3px #291d59;
+  padding: 10px;
+}
+.orbit button:nth-child(even) {
+  translate: 0 32px;
+}
+.orbit i {
+  display: block;
+  width: min(30vw, 140px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  position: relative;
+  margin: 0 auto 28px;
+  background:
+    radial-gradient(ellipse at 29% 20%, #fff9, transparent 37%),
+    repeating-linear-gradient(165deg, #ffffff1c 0 10%, transparent 14% 25%),
+    currentColor;
+  box-shadow:
+    inset -12px -20px 24px #34145173,
+    inset 4px 4px 12px #fff8,
+    0 0 35px color-mix(in srgb, currentColor 48%, transparent);
+  animation: bob 5s infinite;
+}
+.orbit button:nth-child(even) i {
+  animation-delay: -2s;
+}
+.orbit i:after {
+  content: "";
+  position: absolute;
+  inset: 32% -16%;
+  border: 7px solid #fff3bbce;
+  border-top-color: transparent;
+  rotate: -22deg;
+  border-radius: 50%;
+}
+.mission {
+  padding: 18px;
+  background: color-mix(in srgb, var(--tone) 20%, white);
+  border-radius: 24px;
+  margin: 16px auto;
+}
+.station {
+  font-size: 18px;
+  text-align: left;
+}
+.station select {
+  width: 100%;
+  padding: 8px 14px;
+  background: white;
+  color: #302345;
+  margin: 5px auto 12px;
+}
+.station a {
+  color: #463495;
+  text-decoration: underline;
+}
+.station li {
+  margin: 14px 0;
+}
+.station ul {
+  padding-left: 20px;
+}
+.journey details summary {
+  margin: 10px auto;
+  width: fit-content;
+}
+@media (max-width: 640px) {
+  .journey {
+    font-size: 18px;
+  }
+  .journey .options button {
+    flex-basis: 100%;
+  }
+  .journey .orbit button {
+    font-size: 22px;
+  }
+  .journey .orbit {
+    padding-top: 0;
+  }
+  .orbit button:nth-child(even) {
+    translate: 0;
+  }
+}
+@media print {
+  html,
+  body {
+    background: white;
+    display: block;
+  }
+  .sky,
+  .journey button,
+  .trail.trail.trail,
+  .journey details,
+  .station select {
+    display: none !important;
+  }
+  .journey,
+  .journey article,
+  .station {
+    width: 100%;
+    display: block;
+    color: black;
+    box-shadow: none;
+    border: 0;
+    padding: 0;
+    font-size: 14pt;
+  }
+  .journey h1 {
+    text-shadow: none;
+  }
+  .station li {
+    break-inside: avoid;
+  }
+}

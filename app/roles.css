@@ -1,0 +1,127 @@
+﻿.landing {
+  padding: 55px 0 60px;
+  width: min(860px, 94vw);
+}
+.crew {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 25px;
+}
+.crew img {
+  width: 24%;
+  margin-inline: -3.6%;
+  filter: drop-shadow(0 12px 9px #11072590);
+  animation: bob 5s infinite;
+}
+.crew img:nth-child(even) {
+  width: 27%;
+  animation-delay: -2s;
+}
+.crew img:nth-child(3) {
+  width: 32%;
+  z-index: 1;
+  animation-delay: -3s;
+}
+.landing h1 {
+  font-size: clamp(48px, 8vw, 88px);
+  color: #fff4be;
+  text-shadow:
+    0 5px #9563c5,
+    0 9px #472571,
+    0 0 30px #fcb4ff90;
+}
+.landing p {
+  font-size: clamp(22px, 3vw, 31px);
+  margin: 25px 0 32px;
+}
+.roles {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.roles .gold {
+  min-width: 175px;
+}
+.roles .gold:nth-child(2) {
+  background: linear-gradient(#ccfff7, #85e4da);
+  box-shadow:
+    0 7px #528aab,
+    0 15px 20px #100b4599;
+  border-color: #defffa;
+}
+.roles .gold:last-child {
+  background: linear-gradient(#f7eeff, #c7b5ff);
+  box-shadow:
+    0 7px #8467bf,
+    0 15px 20px #100b4599;
+  border-color: #fff4ff;
+}
+.reports .result {
+  text-align: left;
+  font-size: 20px;
+  overflow-wrap: anywhere;
+}
+.reports {
+  max-width: 100vw;
+  overflow-x: clip;
+}
+.reports > *,
+.reports .result > * {
+  max-width: 100%;
+}
+.result h2,
+.result h3 {
+  color: #533889;
+  margin: 18px 0 8px;
+}
+.result h2 {
+  font-size: 24px;
+}
+.result small {
+  color: #625472;
+}
+.result ol {
+  padding-left: 26px;
+}
+.drawingReport {
+  margin: 22px 0;
+  padding: 18px;
+  border-radius: 24px;
+  background: #f1edff;
+  border: 3px solid #c7b5ff;
+}
+.drawingReport img {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  object-fit: contain;
+  margin: 12px auto;
+  border-radius: 16px;
+  background: white;
+  border: 2px solid #ddd2ff;
+}
+.drawingReport p {
+  font-size: 18px;
+}
+.reports > div:last-child {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+@media (max-width: 630px) {
+  .roles {
+    flex-direction: column;
+    align-items: center;
+  }
+  .roles .gold {
+    width: 70%;
+  }
+  .reports .result {
+    font-size: 18px;
+  }
+  .journey article .gold {
+    font-size: 21px;
+  }
+}

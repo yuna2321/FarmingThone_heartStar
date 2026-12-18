@@ -1,0 +1,123 @@
+﻿@keyframes mist {
+  to {
+    transform: scale(1.14) translateX(-3%);
+  }
+}
+@keyframes drift {
+  to {
+    transform: translate(10px, -13px);
+  }
+}
+@keyframes blink {
+  to {
+    opacity: 0.34;
+    scale: 0.7;
+  }
+}
+@keyframes shoot {
+  0%,
+  85% {
+    transform: rotate(-30deg);
+    opacity: 0;
+  }
+  88% {
+    opacity: 1;
+  }
+  100% {
+    transform: rotate(-30deg) translateX(-65vw);
+    opacity: 0;
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    translate: 0 18px;
+    scale: 0.95;
+  }
+}
+@keyframes spray {
+  to {
+    scale: 2;
+    opacity: 0;
+    rotate: 35deg;
+  }
+}
+@keyframes bob {
+  50% {
+    transform: translateY(-6px) rotate(3deg);
+  }
+}
+@keyframes beat {
+  8%,
+  22% {
+    transform: rotate(1.6deg) scale(1.035);
+  }
+  14%,
+  28% {
+    transform: rotate(-1.8deg) scale(0.995);
+  }
+  36%,
+  100% {
+    transform: none;
+  }
+}
+@keyframes sway {
+  25% {
+    transform: rotate(-4deg);
+  }
+  55% {
+    transform: scale(0.91, 0.86) rotate(-2deg);
+  }
+  80% {
+    transform: rotate(4deg);
+  }
+}
+@keyframes ponder {
+  40%,
+  55% {
+    transform: rotate(-5deg) scaleY(0.965);
+  }
+  80% {
+    transform: rotate(1deg);
+  }
+}
+@keyframes rain {
+  15%,
+  60% {
+    opacity: 0.95;
+  }
+  100% {
+    translate: 0 24px;
+    opacity: 0;
+  }
+}
+@keyframes snuggle {
+  0%,
+  100% {
+    transform: scaleY(0.48);
+  }
+  50% {
+    transform: scaleY(1.07);
+  }
+}
+@keyframes nap {
+  50% {
+    transform: rotate(5deg) scaleY(0.95);
+  }
+}
+@keyframes fly {
+  25% {
+    transform: translate(8vw, -10vh) scale(1.5);
+  }
+  100% {
+    transform: translate(34vw, -110vh) scale(0.45);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
